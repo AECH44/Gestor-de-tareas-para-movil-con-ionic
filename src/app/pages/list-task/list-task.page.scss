@@ -1,0 +1,22 @@
+.check::part(container){
+    --border-color-checked: white;
+    --checkmark-color: white;
+    --checkbox-background-checked: green;
+
+
+
+}
+
+
+.button-delete{
+    --background: red;
+    --color: white;
+    margin-left: 20px;
+}
+
+.h-50vh{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+}

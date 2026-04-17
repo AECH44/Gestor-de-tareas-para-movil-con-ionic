@@ -1,15 +1,43 @@
 import { NgModule } from '@angular/core';
 import { PreloadAllModules, RouterModule, Routes } from '@angular/router';
+import { TabsPage } from './pages/tabs/tabs.page';
 
 const routes: Routes = [
+
   {
     path: '',
-    redirectTo: 'folder/inbox',
-    pathMatch: 'full'
+    component: TabsPage,
+    children: [
+      {
+        path:'',
+        redirectTo: 'listTask',
+        pathMatch: 'full'
+
+      },
+
+      {
+    path: 'listTask',
+    loadChildren: () => import('./pages/list-task/list-task.module').then( m => m.ListTaskPageModule)
   },
   {
-    path: 'folder/:id',
-    loadChildren: () => import('./folder/folder.module').then( m => m.FolderPageModule)
+    path: 'createTask',
+    loadChildren: () => import('./pages/create-task/create-task.module').then( m => m.CreateTaskPageModule)
+  }
+  ,
+  {
+    path: 'completedTask',
+    loadChildren: () => import('./pages/completed-task/completed-task.module').then( m => m.CompletedTaskPageModule)
+  },
+      
+
+      
+    ]
+  },
+
+
+  {
+    path: '',
+    loadChildren: () => import('./pages/tabs/tabs.module').then( m => m.TabsPageModule)
   }
 ];
 

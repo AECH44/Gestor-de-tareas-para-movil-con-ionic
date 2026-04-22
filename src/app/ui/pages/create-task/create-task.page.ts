@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
-import { TasKservice } from 'src/app/services/tas-kservice';
-import { Tasks } from 'src/app/models/tasks';
+import { TasKservice } from 'src/app/infractruture/services/tas-kservice';
+import { Tasks } from 'src/app/dominio/models/tasks';
 
 @Component({
   selector: 'app-create-task',
@@ -19,16 +19,18 @@ export class CreateTaskPage implements OnInit {
   ngOnInit() {
   }
 
-  addTaskFunction(){
-    if(this.titleTask.trim() !== ''){
-      const newTask: Tasks = {
-        id: this.counterId++,
-        name: this.titleTask,
-        completed: false
-      };
-      this.service.addTask(newTask);
-      this.titleTask = '';
-    }
+addTaskFunction(){
+  if(this.titleTask.trim() !== ''){
+
+    const newTask: Tasks = {
+      id: Date.now(), 
+      name: this.titleTask,
+      completed: false
+    };
+
+    this.service.addTask(newTask);
+    this.titleTask = '';
   }
+}
 
 }

@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar class="custom-toolbar">
+
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Tareas completadas</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="list-content">
+
+  <div class="task-container">
+
+    <div class="task-card" *ngFor="let task of tasksCompleted">
+
+      <span class="completed">{{ task.name }}</span>
+
+    </div>
+
+    <div *ngIf="tasksCompleted.length === 0" class="empty">
+      No hay tareas completadas 
+    </div>
+
+  </div>
+
+</ion-content>

@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Crear Tarea</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="create-content">
+
+  <div class="form-container">
+
+    <ion-icon name="create-outline" class="form-icon"></ion-icon>
+
+    <ion-item class="input-item">
+      <ion-input
+        [(ngModel)]="titleTask"
+        placeholder="¿Qué necesitas hacer?">
+      </ion-input>
+    </ion-item>
+
+    <ion-button expand="block" class="btn-save" (click)="addTaskFunction()">
+      Guardar tarea
+    </ion-button>
+
+  </div>
+
+</ion-content>

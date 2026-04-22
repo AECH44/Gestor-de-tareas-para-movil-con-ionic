@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ViewDidEnter } from '@ionic/angular';
-import { Tasks } from 'src/app/models/tasks';
-import { TasKservice } from 'src/app/services/tas-kservice';
+import { Tasks } from 'src/app/dominio/models/tasks';
+import { TasKservice } from 'src/app/infractruture/services/tas-kservice';
 
 @Component({
   selector: 'app-completed-task',

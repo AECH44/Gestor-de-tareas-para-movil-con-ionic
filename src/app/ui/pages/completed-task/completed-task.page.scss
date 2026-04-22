@@ -1,0 +1,47 @@
+.custom-toolbar {
+  --background: #a100ff;
+  --color: white;
+}
+
+.list-content {
+  --background: #0f0f0f;
+}
+
+.task-container {
+  padding: 15px;
+}
+
+.task-card {
+  background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
+  border-radius: 18px;
+  padding: 15px;
+  margin-bottom: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 4px 15px rgba(124, 77, 255, 0.2);
+}
+
+.task-info span {
+  color: white;
+  font-size: 16px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 50px;
+  color: #aaa;
+}

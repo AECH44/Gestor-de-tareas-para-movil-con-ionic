@@ -1,0 +1,34 @@
+.custom-toolbar {
+  --background: #a100ff;
+  --color: white;
+}
+
+.create-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px; 
+  margin: 0 auto;   
+  padding: 20px;
+  text-align: center;
+}
+
+.form-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: #a020f0;
+}
+
+.input-item {
+  --background: #1e1e1e;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.btn-save {
+  margin-top: 10px;
+}

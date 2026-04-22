@@ -1,0 +1,44 @@
+<ion-header>
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Tareas</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+<ion-content class="list-content">
+
+  <div class="task-container">
+
+    <div class="task-card" *ngFor="let task of tasks">
+
+      <div class="task-info">
+        <span [class.completed]="task.completed">
+          {{ task.name }}
+        </span>
+      </div>
+
+      <div class="task-actions">
+
+        <ion-checkbox
+          [checked]="task.completed"
+          (ionChange)="completeTask(task.id)">
+        </ion-checkbox>
+
+        <ion-button fill="clear" color="danger" (click)="deleteTask(task.id)">
+          <ion-icon name="trash-outline"></ion-icon>
+        </ion-button>
+
+      </div>
+
+    </div>
+
+    <div *ngIf="tasks.length === 0" class="empty">
+      No hay tareas 🚀
+    </div>
+
+  </div>
+
+</ion-content>
